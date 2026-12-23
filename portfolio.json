@@ -1,0 +1,307 @@
+{
+  "nameEn": "Saja Eqdaih",
+  "nameAr": "سجى اقديح",
+  "email": "sajasa679@gmail.com",
+  "github": "https://github.com/sajaeqdaih",
+  "linkedin": "https://www.linkedin.com/in/eng-saja-eqdaih-31b1023a5",
+  "website": "",
+  "cv": "/Saja-Eqdaih-Software-Developer-CV.pdf",
+  "projects": [
+    {
+      "id": "flow",
+      "title": "FLOW – Balance Manager",
+      "titleAr": "FLOW – أرصدتي",
+      "description": "An offline-first financial management app for tracking balances and transactions, with cloud synchronization. It brings multiple balances, transaction history and financial summaries together.",
+      "descriptionAr": "تطبيق لإدارة الأرصدة والعمليات المالية يعمل دون إنترنت مع مزامنة سحابية، ويجمع الأرصدة وسجل العمليات والملخصات المالية في مكان واحد.",
+      "category": "web",
+      "type": "Finance · Web app",
+      "typeAr": "إدارة مالية · تطبيق ويب",
+      "technologies": [
+        "JavaScript",
+        "Service Worker",
+        "PWA"
+      ],
+      "image": "/projects/flow-showcase.webp",
+      "live": "https://imaginative-melomakarona-3561f1.netlify.app/",
+      "featured": true,
+      "status": "Web app available",
+      "statusAr": "تطبيق ويب متاح",
+      "role": "Development & programming",
+      "roleAr": "تطوير وبرمجة",
+      "features": [
+        "Offline-first",
+        "Cloud sync",
+        "Balance tracking",
+        "Financial reports"
+      ],
+      "featuresAr": [
+        "يعمل دون إنترنت",
+        "مزامنة سحابية",
+        "تتبع الأرصدة",
+        "تقارير مالية"
+      ],
+      "source": "https://github.com/SajaEqdaih/Flow"
+    },
+    {
+      "id": "skillswap",
+      "title": "SkillSwap",
+      "titleAr": "SkillSwap",
+      "description": "A responsive front-end prototype for exchanging skills without payment. It demonstrates matching, people discovery, messaging, session booking and dashboards with local browser data, not a live multi-user backend.",
+      "descriptionAr": "نموذج أولي متجاوب لمنصة تبادل المهارات دون مقابل مالي. يعرض المطابقة واكتشاف الأشخاص والرسائل وحجز الجلسات ولوحات التحكم ببيانات محلية في المتصفح، دون نظام خلفي متعدد المستخدمين.",
+      "category": "web",
+      "type": "Learning · Front-end prototype",
+      "typeAr": "التعلّم · نموذج واجهات أمامية",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "localStorage"
+      ],
+      "image": "/projects/skillswap.webp",
+      "featured": true,
+      "status": "Front-end prototype",
+      "statusAr": "نموذج واجهات أمامية",
+      "role": "Front-end development",
+      "roleAr": "تطوير الواجهات الأمامية",
+      "features": [
+        "Smart matching UI",
+        "Discover people",
+        "Messages UI",
+        "Session booking UI",
+        "Responsive dashboard"
+      ],
+      "featuresAr": [
+        "واجهة مطابقة ذكية",
+        "اكتشاف الأشخاص",
+        "واجهة الرسائل",
+        "واجهة حجز الجلسات",
+        "لوحة متجاوبة"
+      ],
+      "source": "https://github.com/SajaEqdaih/SkillSwap"
+    },
+    {
+      "id": "petra-taxi",
+      "title": "Petra Taxi",
+      "titleAr": "تاكسي البتراء",
+      "description": "A taxi app project for the West Bank, Palestine, featuring map-based ride interfaces, trip status, fare summaries and driver workflows.",
+      "descriptionAr": "مشروع تطبيق تاكسي في الضفة الغربية، فلسطين، يضم واجهات رحلات مع الخرائط وحالة الرحلة وملخص الأجرة وإجراءات السائق.",
+      "category": "mobile",
+      "type": "Transport · Mobile app",
+      "typeAr": "النقل · تطبيق موبايل",
+      "technologies": [],
+      "image": "/projects/petra-trip.webp",
+      "featured": true,
+      "role": "Development contribution",
+      "roleAr": "مساهمة في التطوير",
+      "features": [
+        "Map interface",
+        "Trip workflows",
+        "Fare summary"
+      ],
+      "featuresAr": [
+        "واجهة الخرائط",
+        "إدارة الرحلات",
+        "ملخص الأجرة"
+      ]
+    },
+    {
+      "id": "the-o",
+      "title": "The O",
+      "titleAr": "The O",
+      "description": "A platform in Oman connecting content creators with local businesses and experiences. The web platform is being developed, with a mobile application planned as the next phase.",
+      "descriptionAr": "منصة في سلطنة عُمان تربط صنّاع المحتوى بالأنشطة التجارية والتجارب المحلية. يجري استكمال الويب، ويُخطط لتطوير تطبيق موبايل في المرحلة التالية.",
+      "category": "web",
+      "type": "Oman · Web platform",
+      "typeAr": "سلطنة عُمان · منصة ويب",
+      "technologies": [
+        "HTML",
+        "JavaScript"
+      ],
+      "mark": "O",
+      "live": "https://the-o-app.netlify.app",
+      "featured": true,
+      "status": "In development",
+      "statusAr": "قيد التطوير",
+      "role": "Development contribution",
+      "roleAr": "مساهمة في التطوير",
+      "features": [
+        "Experience discovery",
+        "Creator applications",
+        "Business collaboration"
+      ],
+      "featuresAr": [
+        "استكشاف التجارب",
+        "طلبات صنّاع المحتوى",
+        "التعاون مع الأنشطة التجارية"
+      ],
+      "source": "https://github.com/SajaEqdaih/Theo6",
+      "image": "/projects/the-o.jpg"
+    },
+    {
+      "id": "awn",
+      "title": "Awn – Study Guide",
+      "titleAr": "عون – مرجعك الدراسي",
+      "description": "A mobile study companion that organizes course materials, summaries, books and previous exams, with offline downloads and a GPA calculator.",
+      "descriptionAr": "تطبيق تعليمي للطلبة يجمع المواد والملخصات والكتب والامتحانات السابقة، مع تنزيل المحتوى للاستخدام دون إنترنت وحاسبة المعدل.",
+      "category": "mobile",
+      "technologies": [],
+      "type": "Android · Education",
+      "typeAr": "أندرويد · التعليم",
+      "mark": "A",
+      "live": "https://play.google.com/store/apps/details?id=com.azharhelp",
+      "linkLabel": "Google Play",
+      "linkLabelAr": "Google Play",
+      "featured": true,
+      "status": "Available on Google Play",
+      "statusAr": "متاح على Google Play",
+      "role": "Project contributor",
+      "roleAr": "مساهمة في تطوير المشروع",
+      "features": [
+        "Study resources",
+        "Offline access",
+        "GPA calculator"
+      ],
+      "featuresAr": [
+        "مصادر دراسية",
+        "استخدام دون إنترنت",
+        "حاسبة المعدل"
+      ],
+      "image": "/projects/awn-1.webp",
+      "gallery": [
+        "/projects/awn-1.webp",
+        "/projects/awn-2.webp",
+        "/projects/awn-3.webp",
+        "/projects/awn-4.webp",
+        "/projects/awn-5.webp",
+        "/projects/awn-6.webp"
+      ]
+    },
+    {
+      "id": "pawpal",
+      "title": "PawPal",
+      "titleAr": "PawPal",
+      "description": "A bilingual responsive pet adoption web prototype with search, animal details, saved favorites and demonstration application forms. Data is stored locally in the browser; there is no live adoption backend.",
+      "descriptionAr": "نموذج ويب متجاوب وثنائي اللغة لتبني الحيوانات، مع البحث وعرض التفاصيل والمفضلة ونماذج طلب تجريبية. البيانات محلية في المتصفح دون نظام خلفي للتبني الفعلي.",
+      "category": "web",
+      "type": "Web · Interactive prototype",
+      "typeAr": "ويب · نموذج تفاعلي",
+      "status": "Front-end prototype",
+      "statusAr": "نموذج واجهات أمامية",
+      "technologies": [
+        "HTML",
+        "localStorage"
+      ],
+      "features": [
+        "Search and filters",
+        "Favorites",
+        "Demo forms",
+        "Arabic / English"
+      ],
+      "featuresAr": [
+        "البحث والتصفية",
+        "المفضلة",
+        "نماذج تجريبية",
+        "عربي وإنجليزي"
+      ],
+      "source": "https://github.com/SajaEqdaih/pawpal",
+      "mark": "P"
+    },
+    {
+      "id": "birthdaydrop",
+      "title": "BirthdayDrop",
+      "titleAr": "BirthdayDrop",
+      "description": "An interactive birthday web app with a personalized countdown, virtual cake, surprise wheel and a wish book stored in the browser.",
+      "descriptionAr": "تطبيق ويب تفاعلي لأعياد الميلاد، يضم عدّاً تنازلياً وكعكة افتراضية وعجلة مفاجآت ودفتر أمنيات محفوظ محلياً.",
+      "category": "web",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "type": "Web application",
+      "typeAr": "تطبيق ويب",
+      "mark": "B",
+      "source": "https://github.com/SajaEqdaih/BirthdayDrop"
+    },
+    {
+      "id": "bean-brew",
+      "title": "Bean & Brew",
+      "titleAr": "Bean & Brew",
+      "description": "A mobile-first landing page for a specialty coffee brand, featuring interactive product menus.",
+      "descriptionAr": "واجهة ويب متجاوبة لعلامة قهوة مختصة، تضم عناصر تفاعلية لعرض قائمة المنتجات.",
+      "category": "web",
+      "technologies": [
+        "JavaScript",
+        "CSS",
+        "Flexbox",
+        "Grid"
+      ],
+      "type": "Web interface",
+      "typeAr": "واجهة ويب",
+      "mark": "☕",
+      "source": "https://github.com/SajaEqdaih/Bean-Brew",
+      "features": [
+        "Coffee customizer",
+        "Time-based greetings",
+        "WhatsApp ordering"
+      ],
+      "featuresAr": [
+        "تخصيص القهوة",
+        "تحية حسب الوقت",
+        "الطلب عبر واتساب"
+      ],
+      "image": "/projects/bean-brew.jpg",
+      "imageNote": "Preview from original repository",
+      "imageNoteAr": "معاينة من الكود الأصلي"
+    },
+    {
+      "id": "scholarships",
+      "title": "Scholarships Portal",
+      "titleAr": "بوابة المنح الدراسية",
+      "description": "A dynamic platform for discovering international scholarships, with an admin dashboard for managing listings in real time.",
+      "descriptionAr": "منصة ديناميكية لاستكشاف المنح الدراسية الدولية، مع لوحة تحكم لإدارة الإعلانات وتحديثها.",
+      "category": "web",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "type": "Web platform",
+      "typeAr": "منصة ويب",
+      "mark": "S",
+      "source": "https://github.com/SajaEqdaih/AyaScholar-Portal"
+    },
+    {
+      "id": "world-of-code",
+      "title": "World of Code",
+      "titleAr": "عالم البرمجة",
+      "description": "A bilingual educational website introducing beginners to programming concepts in a responsive, interactive learning environment.",
+      "descriptionAr": "موقع تعليمي ثنائي اللغة يقدّم مفاهيم البرمجة للمبتدئين من خلال بيئة تفاعلية ومتجاوبة.",
+      "category": "web",
+      "technologies": [
+        "HTML"
+      ],
+      "type": "Education",
+      "typeAr": "التعليم",
+      "mark": "</>",
+      "source": "https://github.com/SajaEqdaih/world-of-code"
+    },
+    {
+      "id": "photography-portfolio",
+      "title": "Photography Portfolio Website",
+      "titleAr": "موقع معرض أعمال مصور",
+      "description": "A website built to showcase a photographer’s work, with a separate HTML document, stylesheet and JavaScript implementation.",
+      "descriptionAr": "موقع ويب لعرض أعمال مصور، مبني بملفات HTML وCSS وJavaScript منفصلة.",
+      "category": "web",
+      "type": "Portfolio · Web development",
+      "typeAr": "معرض أعمال · تطوير ويب",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "source": "https://github.com/SajaEqdaih/Portfolio",
+      "mark": "</>"
+    }
+  ]
+}
